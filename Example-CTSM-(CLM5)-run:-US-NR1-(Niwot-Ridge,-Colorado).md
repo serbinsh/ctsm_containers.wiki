@@ -76,3 +76,14 @@ docker run -t -i --hostname=modex --user clmuser -v ~/Data/cesm_input_data:/data
 <br>
 
 5) Explore the outputs!
+
+e.g. concatenate the outputs together and plot using ncview
+```
+130-199-9-234:run sserbin$ cd ~/scratch/CLM5_1552927029/run/
+
+130-199-9-234:run sserbin$ ncrcat CLM5_1552927029.clm2.h0.* all_years.nc
+
+130-199-9-234:run sserbin$ ncview all_years.nc
+```
+
+Plot LAI
