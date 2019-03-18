@@ -1,3 +1,10 @@
-Welcome to the ctsm_containers wiki!
+**Welcome to the CTSM/CTSM-FATES Docker container wiki!**
+<br>
 
-CTSM Technical documentation: https://escomp.github.io/ctsm-docs/doc/build/html/tech_note/index.html
+CTSM technical documentation: https://escomp.github.io/ctsm-docs/doc/build/html/tech_note/index.html
+
+<br>
+
+[FATES techical documentation from CLM5.0 release](
+https://escomp.github.io/ctsm-docs/doc/build/html/tech_note/DGVM/CLM50_Tech_Note_DGVM.html)
+
