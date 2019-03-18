@@ -1,8 +1,11 @@
-1)
+1)Install the Docker engine: https://www.docker.com/get-started
 
 <br>
 
-2) 
+2) Pull down the latest version of the basic CTSM Docker container 
+
+<br>
+
 ```
 docker pull serbinsh/ctsm_containers:ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0
 ```
