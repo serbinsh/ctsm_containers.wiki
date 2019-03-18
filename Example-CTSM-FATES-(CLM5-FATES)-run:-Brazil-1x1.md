@@ -1,4 +1,4 @@
-1)Install the Docker engine: https://www.docker.com/get-started
+1) Install the Docker engine: https://www.docker.com/get-started
 
 <br>
 
