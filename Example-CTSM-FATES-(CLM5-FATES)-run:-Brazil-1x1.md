@@ -105,3 +105,18 @@ MODEL BUILD HAS FINISHED SUCCESSFULLY
 ```
 docker run -t -i --hostname=modex --user clmuser -v /Volumes/data/Model_Data/cesm_input_datasets:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0 /bin/sh -c 'cd /ctsm_output/CLM5FATES_1552925946_1x1brazil/ && ./case.submit'
 ```
+
+<br>
+
+```
+...
+Finished creating component namelists
+-------------------------------------------------------------------------
+ - Prestage required restarts into /ctsm_output/CLM5FATES_1552925946_1x1brazil/run
+ - Case input data directory (DIN_LOC_ROOT) is /data/
+ - Checking for required input datasets in DIN_LOC_ROOT
+-------------------------------------------------------------------------
+run command is mpirun -np 1 -npernode 4 /ctsm_output/CLM5FATES_1552925946_1x1brazil/bld/cesm.exe  >> cesm.log.$LID 2>&1
+```
+
+5) Explore the outputs in "~/scratch/CLM5FATES_1552925946_1x1brazil/run"
