@@ -119,4 +119,6 @@ Finished creating component namelists
 run command is mpirun -np 1 -npernode 4 /ctsm_output/CLM5FATES_1552925946_1x1brazil/bld/cesm.exe  >> cesm.log.$LID 2>&1
 ```
 
+<br>
+
 5) Explore the outputs in "~/scratch/CLM5FATES_1552925946_1x1brazil/run"
