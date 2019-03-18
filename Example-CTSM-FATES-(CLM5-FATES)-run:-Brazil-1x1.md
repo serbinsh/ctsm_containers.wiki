@@ -11,10 +11,13 @@ docker pull serbinsh/ctsm_containers:ctsm-fates_next_api-fates_sci.1.23.0_api.7.
 
 3) Build a new CTSM-FATES case:
 
+```
 Data directory in container: /data
 Output directory in container: /ctsm_output
 Use the -v flag to remap to local locations
+```
 
+```
 Use these arguments to setup the case:
 [optional] Case root location on the container. Defaults to /ctsm_outputs which you can redirect to any location of interest on the host with the -v flag
 -cr|--case_root=/ctsm_outputs
@@ -28,6 +31,7 @@ Select met range to use by selecting the start year
 -mets|--met_start=1998
  And end year of the met files.  Met will be appropriately “recycled” if run length is longer than met length
 -mete--met_end=2002
+```
 
 <br>
 ```
