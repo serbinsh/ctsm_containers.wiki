@@ -1,5 +1,7 @@
 NOTE: Using Ryan Knox et al "Meteorological and surface data at NGEET sites, converted into formats usable by the land-models driving FATES. Surface datasets are model release dependent, and may have to be re-processed for later versions of the model. " driver data. Not yet publicly available.
 
+NOTE: This is a WIP document
+
 <br>
 
 1) Install the Docker engine: https://www.docker.com/get-started
