@@ -82,4 +82,19 @@ cesm model version found: clm5.0.dev008-88-ge862304
 Batch_system_type is none
  Creating Case directory /ctsm_output/CLM5FATES_1552925946_1x1brazil
 *** Switching directory to CASE: /ctsm_output/CLM5FATES_1552925946_1x1brazil
+
+...
+
+sice built in 1.847934 seconds
+sesp built in 1.902312 seconds
+socn built in 2.048239 seconds
+sglc built in 2.171624 seconds
+swav built in 2.178376 seconds
+datm built in 3.448157 seconds
+mosart built in 9.395214 seconds
+Building cesm with output to /ctsm_output/CLM5FATES_1552925946_1x1brazil/bld/cesm.bldlog.190318-161928
+Time spent not building: 3.344911 sec
+Time spent building: 184.835321 sec
+MODEL BUILD HAS FINISHED SUCCESSFULLY
+*** Finished building new case in CASE: /ctsm_output/CLM5FATES_1552925946_1x1brazil
 ```
