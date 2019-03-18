@@ -34,8 +34,7 @@ Select met range to use by selecting the start year
 ```
 
 <br>
+
 ```
-
 docker run -t -i --hostname=modex --user clmuser -v ~/data/model_data/cesm_input_datasets:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0 /ctsm_run_scripts/create_case_ctsmfates_1pt_example_1x1brazil.sh -sy='1999-01-01' -ny=5 -rt=startup -mets=1998 -mete=2002
-
 ```
