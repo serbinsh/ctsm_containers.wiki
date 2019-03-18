@@ -85,5 +85,3 @@ e.g. concatenate the outputs together and plot using ncview
 
 130-199-9-234:run sserbin$ ncview all_years.nc
 ```
-
-Plot LAI
