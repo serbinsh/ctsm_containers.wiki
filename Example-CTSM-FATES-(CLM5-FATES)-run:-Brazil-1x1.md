@@ -36,7 +36,7 @@ Select met range to use by selecting the start year
 <br>
 
 ```
-docker run -t -i --hostname=modex --user clmuser -v ~/data/model_data/cesm_input_datasets:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0 /ctsm_run_scripts/create_case_ctsmfates_1pt_example_1x1brazil.sh -sy='1999-01-01' -ny=5 -rt=startup -mets=1998 -mete=2002
+docker run -t -i --hostname=modex --user clmuser -v /Volumes/data/Model_Data/cesm_input_datasets:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0 /ctsm_run_scripts/create_case_ctsmfates_1pt_example_1x1brazil.sh -sy='1999-01-01' -ny=5 -rt=startup -mets=1998 -mete=2002
 ```
 
 ```
@@ -97,4 +97,11 @@ Time spent not building: 3.344911 sec
 Time spent building: 184.835321 sec
 MODEL BUILD HAS FINISHED SUCCESSFULLY
 *** Finished building new case in CASE: /ctsm_output/CLM5FATES_1552925946_1x1brazil
+```
+
+<br>
+
+4) Run the case:
+```
+docker run -t -i --hostname=modex --user clmuser -v /Volumes/data/Model_Data/cesm_input_datasets:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0 /bin/sh -c 'cd /ctsm_output/CLM5FATES_1552925946_1x1brazil/ && ./case.submit'
 ```
