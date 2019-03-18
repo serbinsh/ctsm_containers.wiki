@@ -125,3 +125,9 @@ run command is mpirun -np 1 -npernode 4 /ctsm_output/CLM5FATES_1552925946_1x1bra
 <br>
 
 5) Explore the outputs in "~/scratch/CLM5FATES_1552925946_1x1brazil/run"
+
+```
+130-199-9-234:run sserbin$ ncrcat CLM5FATES_1552925946_1x1brazil.clm2.h0.* all_years.nc
+
+130-199-9-234:run sserbin$ ncview all_years.nc
+```
