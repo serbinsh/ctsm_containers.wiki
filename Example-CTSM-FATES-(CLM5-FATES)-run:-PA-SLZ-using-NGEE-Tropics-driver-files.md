@@ -34,5 +34,5 @@ docker run -t -i --hostname=modex --user clmuser -v /Users/sserbin/Data/clm_fate
 
 4) Run the case:
 ```
-docker run -t -i --hostname=modex --user clmuser -v ~/Data/cesm_input_data/site_data:/ctsm_run_scripts -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0 /bin/sh -c 'cd /ctsm_output/CLM5FATES_1552945900_1x1PASLZ/ && ./case.submit'
+docker run -t -i --hostname=modex --user clmuser -v /Users/sserbin/Data/clm_fates_case_scripts:/ctsm_run_scripts -v /Volumes/data/Model_Data/cesm_input_datasets:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0 /bin/sh -c 'cd /ctsm_output/CLM5FATES_1552945900_1x1PASLZ/ && ./case.submit'
 ```
