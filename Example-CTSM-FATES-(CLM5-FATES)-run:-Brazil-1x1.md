@@ -4,8 +4,6 @@ Run the Jupyter notebook - https://github.com/serbinsh/ctsm_containers/blob/mast
 <br>
 
 Option 2: Run in the basic bash terminal
-
-<br>
 <br>
 
 1) Install the Docker engine: https://www.docker.com/get-started
