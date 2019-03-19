@@ -1,5 +1,6 @@
 **Option 1: Run the Jupyter notebook**
-https://github.com/serbinsh/ctsm_containers/blob/master/notebooks/ctsm_fates/ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0_brazil_1x1.ipynb
+https://github.com/serbinsh/ctsm_containers/blob/master/notebooks/ctsm_fates/ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0_brazil_1x1.ipynb {WIP}
+
 <br>
 <br>
 
