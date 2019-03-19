@@ -1,8 +1,13 @@
 Option 1: 
 Run the Jupyter notebook - https://github.com/serbinsh/ctsm_containers/blob/master/notebooks/ctsm_fates/ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0_brazil_1x1.ipynb
+<br>
+<br>
 
 Option 2: Run in the basic bash terminal
+
 <br>
+<br>
+
 1) Install the Docker engine: https://www.docker.com/get-started
 
 <br>
