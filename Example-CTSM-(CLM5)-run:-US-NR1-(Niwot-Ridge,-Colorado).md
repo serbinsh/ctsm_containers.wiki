@@ -1,3 +1,10 @@
+**Option 1: Run the Jupyter notebook**
+https://github.com/serbinsh/ctsm_containers/blob/master/notebooks/ctsm/run_ctsm_example_1.ipynb
+<br>
+<br>
+
+**Option 2: Run in the basic bash terminal**
+<br>
 
 1) Install the Docker engine: https://www.docker.com/get-started
 
