@@ -5,6 +5,9 @@ CTSM technical documentation: https://escomp.github.io/ctsm-docs/doc/build/html/
 
 <br>
 
+FATES code source: https://github.com/NGEET/fates
+<br>
+
 [FATES techical documentation from CLM5.0 release](
 https://escomp.github.io/ctsm-docs/doc/build/html/tech_note/DGVM/CLM50_Tech_Note_DGVM.html)
 
