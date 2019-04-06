@@ -5,6 +5,10 @@ CTSM technical documentation: https://escomp.github.io/ctsm-docs/doc/build/html/
 
 <br>
 
+CTSM user guide: https://escomp.github.io/ctsm-docs/doc/build/html/users_guide/index.html
+
+<br>
+
 FATES code source: https://github.com/NGEET/fates
 <br>
 
