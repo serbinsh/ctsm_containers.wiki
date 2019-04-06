@@ -3,8 +3,6 @@
 
 CTSM technical documentation: https://escomp.github.io/ctsm-docs/doc/build/html/tech_note/index.html
 
-<br>
-
 CTSM user guide: https://escomp.github.io/ctsm-docs/doc/build/html/users_guide/index.html
 
 <br>
