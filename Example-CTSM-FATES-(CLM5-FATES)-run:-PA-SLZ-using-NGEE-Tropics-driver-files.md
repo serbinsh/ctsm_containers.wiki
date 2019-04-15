@@ -52,7 +52,7 @@ singularity pull docker://serbinsh/ctsm_containers:ctsm-fates_next_api-fates_sci
 2) Build a new CTSM-FATES case:
 
 ```
-singularity exec -B /data/Model_Data/cesm_input_datasets:/data -B /data/Model_Output/clm-elm_runs:/ctsm_output ctsm_containers-ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0.simg /ctsm_run_scripts/create_case_ctsmfates_1pt_example_PA-SLZ.sh -sy='1900-01-01' -ny=120 -rt=startup -mets=2008 -mete=2016
+singularity exec -B /data/Model_Data/cesm_input_datasets:/data -B /data/Model_Output/clm-elm_runs:/ctsm_output /data/sserbin/singularity/ctsm_containers-ctsm-fates_next_api-fates_sci.1.23.0_api.7.1.0.simg /ctsm_run_scripts/create_case_ctsmfates_1pt_example_PA-SLZ.sh -sy='1900-01-01' -ny=120 -rt=startup -mets=2008 -mete=2016
 ```
 
 <br>
