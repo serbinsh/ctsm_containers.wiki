@@ -22,13 +22,13 @@ Start year: '1998-01-01'
 Number of run years: 2
 
 ```
-docker run -t -i --hostname=docker --user clmuser -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-release-clm5.0.15 /ctsm_run_scripts/create_case_1pt_example_USNR1.sh '1998-01-01' 2
+docker run -t -i --hostname=docker --user clmuser -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-release-clm5.0.18 /ctsm_run_scripts/create_case_1pt_example_USNR1.sh '1998-01-01' 2
 ```
 
 This will start building the case, example:
 
 ```
-130-199-9-234:~ sserbin$ docker run -t -i --hostname=docker --user clmuser -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-release-clm5.0.15 /ctsm_run_scripts/create_case_1pt_example_USNR1.sh '1998-01-01' 2
+130-199-9-234:~ sserbin$ docker run -t -i --hostname=docker --user clmuser -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-release-clm5.0.18 /ctsm_run_scripts/create_case_1pt_example_USNR1.sh '1998-01-01' 2
 /ctsm_run_scripts
 Start year: 1998-01-01
 Number of years: 2
@@ -63,7 +63,7 @@ Pes comments: none
 No project info available
 No charge_account info available, using value from PROJECT
 No project info available
-cesm model version found: release-clm5.0.15
+cesm model version found: release-clm5.0.18
 Batch_system_type is none
  Creating Case directory /ctsm_output/CLM5_1552924779
 *** Switching directory to CASE: /ctsm_output/CLM5_1552924779
@@ -77,7 +77,7 @@ Take note of the auto-generated output folder in ~/scratch **CLM5_1552924779**
 4) Once the build is finished, run the case:
 
 ```
-docker run -t -i --hostname=docker --user clmuser -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-release-clm5.0.15 /bin/sh -c 'cd /ctsm_output/CLM5_1552924779/ && ./case.submit'
+docker run -t -i --hostname=docker --user clmuser -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-release-clm5.0.18 /bin/sh -c 'cd /ctsm_output/CLM5_1552924779/ && ./case.submit'
 ```
 
 <br>
