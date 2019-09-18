@@ -11,7 +11,7 @@ https://github.com/serbinsh/ctsm_containers/blob/master/notebooks/ctsm/run_ctsm_
 <br>
 
 2) Pull down the latest version of the basic CTSM Docker container <br>
-```docker pull serbinsh/ctsm_containers:ctsm-release-clm5.0.15```
+```docker pull serbinsh/ctsm_containers:ctsm-release-clm5.0.18```
 
 <br>
 
