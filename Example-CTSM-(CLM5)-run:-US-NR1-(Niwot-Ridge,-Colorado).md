@@ -22,13 +22,13 @@ Start year: '1998-01-01'
 Number of run years: 2
 
 ```
-docker run -t -i --hostname=modex --user clmuser -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-release-clm5.0.15 /ctsm_run_scripts/create_case_1pt_example_USNR1.sh '1998-01-01' 2
+docker run -t -i --hostname=docker --user clmuser -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-release-clm5.0.15 /ctsm_run_scripts/create_case_1pt_example_USNR1.sh '1998-01-01' 2
 ```
 
 This will start building the case, example:
 
 ```
-130-199-9-234:~ sserbin$ docker run -t -i --hostname=modex --user clmuser -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-release-clm5.0.15 /ctsm_run_scripts/create_case_1pt_example_USNR1.sh '1998-01-01' 2
+130-199-9-234:~ sserbin$ docker run -t -i --hostname=docker --user clmuser -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-release-clm5.0.15 /ctsm_run_scripts/create_case_1pt_example_USNR1.sh '1998-01-01' 2
 /ctsm_run_scripts
 Start year: 1998-01-01
 Number of years: 2
@@ -47,7 +47,7 @@ GLC component is Stub glacier (land ice) component
 WAV component is Stub wave component
 ESP component is
 Pes     specification file is /ctsm/cime/../cime_config/config_pes.xml
-Machine is modex
+Machine is docker
 Pes setting: grid match    is l%0.9x1.25
 Pes setting: grid          is a%0.9x1.25_l%0.9x1.25_oi%null_r%r05_g%null_w%null_m%gx1v6
 Pes setting: compset       is 2000_DATM%GSWP3v1_CLM50%BGC-CROP_SICE_SOCN_MOSART_SGLC_SWAV
@@ -77,7 +77,7 @@ Take note of the auto-generated output folder in ~/scratch **CLM5_1552924779**
 4) Once the build is finished, run the case:
 
 ```
-docker run -t -i --hostname=modex --user clmuser -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-release-clm5.0.15 /bin/sh -c 'cd /ctsm_output/CLM5_1552924779/ && ./case.submit'
+docker run -t -i --hostname=docker --user clmuser -v ~/Data/cesm_input_data:/data -v ~/scratch:/ctsm_output serbinsh/ctsm_containers:ctsm-release-clm5.0.15 /bin/sh -c 'cd /ctsm_output/CLM5_1552924779/ && ./case.submit'
 ```
 
 <br>
